@@ -1,0 +1,39 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color: rgb(186, 143, 83);
+}
+
+header {
+  margin-top: 20px;
+  margin-left: 20px;
+  margin-right: 20px;
+  border-radius: 30px;
+  background-color: salmon;
+  color: white;
+  padding: 1rem;
+}
+
+header h1 {
+  margin: 0;
+}
+
+nav ul {
+  background-color: pink;
+  margin-left: 40px;
+  margin-right: 40px;
+  align-items: center;
+  justify-content: center;
+  list-style: none;
+  padding: 0;
+  display: flex;
+  gap: 1rem;
+}
+
+body{
+  
+  display: flex;
+  float: right;
+}
+
